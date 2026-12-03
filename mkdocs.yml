@@ -1,0 +1,31 @@
+site_name: Стайлгайд AI BI Platform
+site_description: Правила подготовки и сопровождения документации AI BI Platform
+repo_url: https://github.com/AlekseyEA/style-guide-project
+repo_name: AlekseyEA/style-guide-project
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: ru
+  font: false
+
+plugins:
+  - search:
+      lang: ru
+
+markdown_extensions:
+  - tables
+  - fenced_code
+
+nav:
+  - Главная: index.md
+  - Назначение и область применения: scope.md
+  - Язык и стиль изложения: language.md
+  - Терминология и сокращения: terminology.md
+  - Орфография и типографика: typography.md
+  - Структура документов и шаблоны: document-templates.md
+  - Оформление Markdown: markdown.md
+  - Технические описания и примеры: technical-examples.md
+  - Требования и ограничения: requirements.md
+  - Организация и навигация: navigation.md
+  - Проверка и сопровождение: review.md
