@@ -1,0 +1,17 @@
+{
+  "name": "ai-bi-platform-style-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Markdown checks for AI BI Platform documentation",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "markdownlint-cli2",
+    "lint:fix": "markdownlint-cli2 --fix"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  }
+}
