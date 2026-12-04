@@ -24,5 +24,6 @@
 - [Оформление Markdown](markdown.md)
 - [Технические описания и примеры](technical-examples.md)
 - [Требования, ограничения и статус возможностей](requirements.md)
+- [Доступность текста](accessibility.md)
 - [Организация и навигация](navigation.md)
 - [Проверка и сопровождение](review.md)
